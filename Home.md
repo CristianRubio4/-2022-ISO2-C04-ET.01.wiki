@@ -6,7 +6,8 @@ La clase Bisiesto define una clase que representa una fecha y tiene métodos par
 
 El constructor Bisiesto(int dia, int mes, int anio) recibe tres parámetros: el día, el mes y el año de la fecha. Además, este constructor lanza una excepción de tipo NumeroFueraDeRangoException si alguno de los parámetros no está dentro del rango permitido (por ejemplo, si el día es menor que 1 o mayor que 31).
 
-![ECLIPSE - p1 1 1_src_main_java_C04_C04_ISO2_ET01_Bisiesto java - Eclipse IDE 23_12_2022 17_06_59](https://user-images.githubusercontent.com/115927285/209365476-f1de99c1-9d33-4bcc-9e92-c09c152b861a.png)
+
+![ECLIPSE - p1 1 1_src_main_java_C04_C04_ISO2_ET01_Bisiesto java - Eclipse IDE 23_12_2022 17_06_59 (2)](https://user-images.githubusercontent.com/115927285/209366393-9550bd4d-6400-4c0c-b117-a70dbdbabb1f.png)
 
 Los métodos getDia(), getMes() y getAnio() son getters que permiten acceder al valor de las variables de instancia dia, mes y anio, respectivamente.
 

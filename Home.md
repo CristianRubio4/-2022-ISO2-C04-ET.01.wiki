@@ -19,6 +19,11 @@ Por último, el método bisiesto(int anio) verifica si un año es bisiesto. Un a
 
 ![ECLIPSE - p1 1 1_src_main_java_C04_C04_ISO2_ET01_Bisiesto java - Eclipse IDE 23_12_2022 17_15_07 (2)](https://user-images.githubusercontent.com/115927285/209366063-52e73b02-12c6-441d-bf81-15746e92dae7.png)
 
+Tambien hemos creado una clase que contiene una excepción, *"NumeroFueraDeRangoException"*, la cual podemos ver en la siguiente imagen.
+![image](https://user-images.githubusercontent.com/114807919/209401824-c6c01c91-744d-4402-951c-2a317b0def07.png)
+
+
+
 ----- 
 
 # Pruebas mediante JUnit

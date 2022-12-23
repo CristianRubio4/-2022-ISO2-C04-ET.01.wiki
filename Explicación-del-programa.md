@@ -1,1 +1,4 @@
-explicaion del programam
+constructor Bisiesto
+Metodos Gets y Sets
+
+Metodo bisiesto
